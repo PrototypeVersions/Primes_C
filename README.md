@@ -1,0 +1,20 @@
+# Beale_C — a bounded-degree factor-count approach to twin primes
+
+13 December 2026. Independent research workspace. **No proof of twin primes, Goldbach, or Beal is claimed.**
+
+Read-only sources: [Beale_A](https://github.com/PrototypeVersions/Beale_A) (especially REFLECTION.md, PARITY_TEST.md, TWIN_LONG.md and GAP_OBSTRUCTION.md) and [Beale_B](https://github.com/PrototypeVersions/Beale_B) (README.md and REVIEW.md). Neither is modified. A proposes square-root reflected-divisor correlations; B verifies algebra, corrects the higher-factor sign claim and exposes a parity obstruction. A's analytic correlations are not certified here.
+
+## An independent target
+
+The main note [CUBIC_MOMENTS.md](CUBIC_MOMENTS.md) develops an elementary, bounded-coefficient cubic minorant on pairs of X^(2/9)-rough integers separated by exactly 2. Its four factorial moments would suffice, even with limited accuracy, to establish a positive proportion of the predicted twin-prime count. It avoids the unbounded higher-factor signed weights in A/B, but the requisite moment estimate is OPEN. The proposed reference value is positive with an elementary rational certificate, independent of numerical integration. See the note for exact statements and caveats.
+
+The companion [check_moments.py](check_moments.py) tests exact finite identities and prints the score, not a proof by computation.
+
+## Research discipline and handoff
+
+1. First attempt a genuinely arithmetic estimate of the cubic combination. Do not assume independent factor counts. In particular, test every proposed estimate against the parity-deleted model in B.
+2. Split marked-prime products by their size and side of the shift; examine switching and bilinear/dispersion estimates. Merely expanding CRT congruences with a trivial remainder does not suffice.
+3. Compare known bounds for two-point multiplicative functions, Chen's sieve and the function-field analogues. A claimed fixed-form Chowla theorem does not automatically apply to polynomially moving roughness or yield the X/log^2 X accuracy needed here.
+4. If this avenue stalls, revisit the square-root correlation audit in A, or investigate Goldbach's exact additive shift analog; for Beal keep the effective-abc and modular signature problems separate. Ordinary abc finiteness is not elimination.
+5. Label all assumptions and new lemmas; retain failed estimates. No novelty or publication claim before independent review.
+
