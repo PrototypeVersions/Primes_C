@@ -18,3 +18,7 @@ The companion [check_moments.py](check_moments.py) tests exact finite identities
 4. If this avenue stalls, revisit the square-root correlation audit in A, or investigate Goldbach's exact additive shift analog; for Beal keep the effective-abc and modular signature problems separate. Ordinary abc finiteness is not elimination.
 5. Label all assumptions and new lemmas; retain failed estimates. No novelty or publication claim before independent review.
 
+
+## Second pass: exact optimization
+
+See [MOMENT_OPTIMIZATION.md](MOMENT_OPTIMIZATION.md) for a nonnegative zero-twin table matching every reference quadratic moment, an exact certificate that the original cubic is optimal among all bivariate cubic minorants, and a simpler cubic dropping pure third moments. The remaining target is mixed second-first moments with nonlargest prime marks, including combined moduli up to X^(7/6). Run `python verify_optimization.py` (SymPy required) to verify symbolic identities. No full proof or arithmetic moment bound yet.
