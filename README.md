@@ -22,3 +22,7 @@ The companion [check_moments.py](check_moments.py) tests exact finite identities
 ## Second pass: exact optimization
 
 See [MOMENT_OPTIMIZATION.md](MOMENT_OPTIMIZATION.md) for a nonnegative zero-twin table matching every reference quadratic moment, an exact certificate that the original cubic is optimal among all bivariate cubic minorants, and a simpler cubic dropping pure third moments. The remaining target is mixed second-first moments with nonlargest prime marks, including combined moduli up to X^(7/6). Run `python verify_optimization.py` (SymPy required) to verify symbolic identities. No full proof or arithmetic moment bound yet.
+
+## Third pass: quarter-cutoff quadratic target
+
+See [QUARTER_CUTOFF.md](QUARTER_CUTOFF.md). Increasing the roughness threshold to X^(1/4) permits an optimal quadratic minorant with positive reference score (approximately 0.3966 times the twin-prime prediction). The standard dimension-two upper sieve bounds the contribution of nonlargest marked primes above X^(1/2-epsilon) by O((epsilon+o_epsilon(1))X/log^2 X). Consequently only marked moduli bounded below X by a fixed power are required, but the rough cofactor correlations on these progressions remain unproved. The higher cutoff also falls outside the usual dimension-two lower sieve's positive range. Run `python check_quarter.py` for exact finite checks. Next: attack the signed arithmetic combination itself; do not regard further polynomial optimization as a solution to parity.
