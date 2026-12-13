@@ -30,3 +30,7 @@ See [QUARTER_CUTOFF.md](QUARTER_CUTOFF.md). Increasing the roughness threshold t
 ## Fourth pass: direct divisor marks
 
 [DIRECT_DIVISORS.md](DIRECT_DIVISORS.md) removes the largest-prime condition from the quadratic moments at theta>=3/10. The reference score at theta=3/10 is about 0.74185 (certified >13/18). The triple-factor contamination is unconditionally O((eta^2+o_eta(1))X/log^2 X), eta=1/3-theta, by a standard two-linear-form upper sieve. The resulting four-term signed CRT correlation has only ordinary marks and moduli <=X^(1-2epsilon). It still requires a genuinely new roughness-sensitive estimate. Further polynomial refinements are unlikely to help; prioritize independent audit of A's analytic reduction or a new bilinear mechanism. Finite checks from prior passes were independently rerun. No full proof.
+
+## Fifth pass: independent reflection audit
+
+[REFLECTION_AUDIT.md](REFLECTION_AUDIT.md) checks the published Maynard, Bettin--Chandee and fundamental-lemma hypotheses used in A's Section 2, reconstructs the two-divisor remainder estimate, and strengthens its allowable sieve level from the chosen X^(1/1000) to X^kappa for any fixed kappa<1/58. The improvement uses the full trilinear frequency sum and sparse coefficient norms. This supports the analytic reduction but does not establish positivity of the even-composite correlation. Expert review and comparison with established asymptotic-sieve literature remain necessary. No full proof.
