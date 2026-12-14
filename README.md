@@ -1,8 +1,8 @@
-# Beale_C — a bounded-degree factor-count approach to twin primes
+# Primes_C — a bounded-degree factor-count approach to twin primes
 
 13 December 2026. Independent research workspace. **No proof of twin primes, Goldbach, or Beal is claimed.**
 
-Read-only sources: [Beale_A](https://github.com/PrototypeVersions/Beale_A) (especially REFLECTION.md, PARITY_TEST.md, TWIN_LONG.md and GAP_OBSTRUCTION.md) and [Beale_B](https://github.com/PrototypeVersions/Beale_B) (README.md and REVIEW.md). Neither is modified. A proposes square-root reflected-divisor correlations; B verifies algebra, corrects the higher-factor sign claim and exposes a parity obstruction. A's analytic correlations are not certified here.
+Read-only sources: [Primes_A](https://github.com/PrototypeVersions/Primes_A) (especially REFLECTION.md, PARITY_TEST.md, TWIN_LONG.md and GAP_OBSTRUCTION.md) and [Primes_B](https://github.com/PrototypeVersions/Primes_B) (README.md and REVIEW.md). Neither is modified. A proposes square-root reflected-divisor correlations; B verifies algebra, corrects the higher-factor sign claim and exposes a parity obstruction. A's analytic correlations are not certified here.
 
 ## An independent target
 
