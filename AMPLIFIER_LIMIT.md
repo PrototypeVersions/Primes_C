@@ -1,6 +1,6 @@
 # Amplifier audit and the prime/semiprime comparison profile
 
-13 December 2026, seventh pass. No twin-prime proof. This pass checks the relevant amplifier in Hughes, identifies an exact support obstruction, and proves a standard-sieve comparison profile on the polynomially rough part. No novelty claim. Neither Beale_A nor Beale_B is changed.
+13 December 2026, seventh pass. No twin-prime proof. This pass checks the relevant amplifier in Hughes, identifies an exact support obstruction, and proves a standard-sieve comparison profile on the polynomially rough part. No novelty claim. Neither Primes_A nor Primes_B is changed.
 
 ## 1. What the amplifier actually covers
 
