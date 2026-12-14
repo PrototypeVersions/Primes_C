@@ -1,6 +1,6 @@
 # Relative parity cancellation: a subexponential window and a sharp missing scale
 
-13 December 2026, sixth pass. **No proof of twin primes.** This note derives precise consequences CONDITIONAL on the statements in a new preprint, not on an established or independently certified theorem. The elementary scale obstruction in Section 4 does not depend on that preprint. No changes to Beale_A or Beale_B.
+13 December 2026, sixth pass. **No proof of twin primes.** This note derives precise consequences CONDITIONAL on the statements in a new preprint, not on an established or independently certified theorem. The elementary scale obstruction in Section 4 does not depend on that preprint. No changes to Primes_A or Primes_B.
 
 ## 1. New literature and exactly what is used
 
@@ -48,7 +48,7 @@ are O(X L^(-1/2+e))=o(C_h(X,z)). For each s,t in {-1,+1}, the exact indicator id
     1_{R_z(n)=R_z(n+h)=1, lambda(n)=s, lambda(n+h)=t}
       = (R_z(n)+s F_z(n))(R_z(n+h)+t F_z(n+h))/4
 
-then proves that each of the four parity cells contains (1/4+o(1))C_h(X,z). In particular this would be a positive even-even correlation on true rough integer pairs at these subexponential cutoffs. The parity-deleted model of Beale_B fails these relative estimates.
+then proves that each of the four parity cells contains (1/4+o(1))C_h(X,z). In particular this would be a positive even-even correlation on true rough integer pairs at these subexponential cutoffs. The parity-deleted model of Primes_B fails these relative estimates.
 
 This does NOT imply twins: Omega on the support is not bounded independently of X, because log X/log z=L^(1-a) tends to infinity. Even the odd-odd cell includes many pairs with at least three factors. No quantitative transfer to polynomial roughness is justified.
 
