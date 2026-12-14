@@ -1,6 +1,6 @@
 # Independent audit of the reflected-divisor correlations and a stronger sieve level
 
-13 December 2026, fifth pass. This note audits Beale_A/REFLECTION.md, Section 2, against the original theorem statements. Neither A nor B is changed. No twin-prime proof. The new estimate is a proposed analytic strengthening, with the proof given below; independent expert review remains appropriate.
+13 December 2026, fifth pass. This note audits Primes_A/REFLECTION.md, Section 2, against the original theorem statements. Neither A nor B is changed. No twin-prime proof. The new estimate is a proposed analytic strengthening, with the proof given below; independent expert review remains appropriate.
 
 ## 1. Sources and status
 
