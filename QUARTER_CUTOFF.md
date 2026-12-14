@@ -43,7 +43,7 @@ H22 = v(1+u+v)
 ```
 and all other entries zero. Nonnegativity follows from 1<u<11/10 and 0<v<=1/6. Direct expansion shows H and b_i b_j have the same moments against binom(i,a)binom(j,b) for a+b<=2. Symmetry reduces the check to (a,b)=(0,0),(1,0),(2,0),(1,1); these span the symmetric degree-two space, and antisymmetric moments vanish. Every minorant has expectation at most H00, which P attains since its values vanish at all non-origin support points of H. This does not establish any joint asymptotic on the integers.
 
-The Beale_B opposite-parity reference table gives the score -2uv<=0: the only nonzero contributions with i+j odd come from (1,2),(2,1). Thus the moment target requires new parity-sensitive arithmetic.
+The Primes_B opposite-parity reference table gives the score -2uv<=0: the only nonzero contributions with i+j odd come from (1,2),(2,1). Thus the moment target requires new parity-sensitive arithmetic.
 
 ## 3. Unconditional removal of the balanced strip
 
