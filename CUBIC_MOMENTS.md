@@ -82,7 +82,7 @@ Then the cubic lower bound is > (1/4-20/100) A_X = A_X/20. More flexibly, a dire
 
 ## 3. Parity stress test
 
-Adapt Beale_B's parity-deletion model to the reference factor table by replacing each cell b_i b_j with (1-(-1)^(i+j)) b_i b_j. This retains only opposite-parity side counts. It annihilates the prime-prime cell and gives the following cubic score. The k=5 coefficient is: model C_5/A_X = 4 b_3 b_4; Q(5)=-4. Thus the score is exactly -16 b_3 b_4 <=0. All other nonzero Q values occur at even k and are deleted. The four proposed one-sided moment estimates therefore cannot all hold in that model. This is a required test of a genuine parity-sensitive input, not evidence that the input is true on the integers.
+Adapt Primes_B's parity-deletion model to the reference factor table by replacing each cell b_i b_j with (1-(-1)^(i+j)) b_i b_j. This retains only opposite-parity side counts. It annihilates the prime-prime cell and gives the following cubic score. The k=5 coefficient is: model C_5/A_X = 4 b_3 b_4; Q(5)=-4. Thus the score is exactly -16 b_3 b_4 <=0. All other nonzero Q values occur at even k and are deleted. The four proposed one-sided moment estimates therefore cannot all hold in that model. This is a required test of a genuine parity-sensitive input, not evidence that the input is true on the integers.
 
 ## 4. Arithmetic route, and where it currently fails
 
